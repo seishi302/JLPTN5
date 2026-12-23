@@ -1,0 +1,19 @@
+{
+  "name": "日文 N5 漸進學習｜閱讀與聽力",
+  "short_name": "日文 N5",
+  "description": "以 689 個日文 N5 單字為基礎的離線語言學習網站，整合間隔重複字卡、閱讀理解與聽力測驗。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F4EC",
+  "theme_color": "#2B4C7E",
+  "orientation": "portrait-primary",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

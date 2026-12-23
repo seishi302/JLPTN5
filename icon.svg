@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="日文 N5 學習">
+  <rect width="192" height="192" rx="40" fill="#2B4C7E"/>
+  <rect x="18" y="18" width="156" height="156" rx="28" fill="none" stroke="#F7F4EC" stroke-opacity="0.24" stroke-width="3"/>
+  <text x="96" y="114" text-anchor="middle" font-family="'Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" font-size="78" font-weight="800" fill="#F7F4EC" letter-spacing="-2">日</text>
+  <rect x="114" y="114" width="50" height="34" rx="8" fill="#C84B31"/>
+  <text x="139" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">N5</text>
+</svg>
